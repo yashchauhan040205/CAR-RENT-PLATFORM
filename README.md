@@ -1,8 +1,7 @@
 🚗 Car Rental Platform
 📌 Project Overview
 
-Car Rental Platform is a full-stack web application that allows users to browse, book, and manage rental cars online. Owners can add and manage their cars, while users can search, view availability, and make bookings securely.
-
+Car Rental Platform is a full-stack web application that allows users to browse, book, and manage rental cars online. Owners can add and manage their cars, while userss can search, view availability, and make bookings securely.
 This project is built using the MERN stack and demonstrates authentication, role-based access, CRUD operations, file uploads, and database integration.
 
 🚀 Features
